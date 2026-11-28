@@ -190,6 +190,15 @@ If you find this work useful, please cite:
 }
 ```
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=SamsungLabs%2FLittleBit&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SamsungLabs/LittleBit&amp;type=date&amp;legend=top-left&amp;theme=dark">
+    <img src="https://api.star-history.com/chart?repos=SamsungLabs/LittleBit&amp;type=date&amp;legend=top-left" alt="GitHub stars for SamsungLabs/LittleBit over time">
+  </picture>
+</a>
+
 ## License
 
 This project is licensed under the [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license.
